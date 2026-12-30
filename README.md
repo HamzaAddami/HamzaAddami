@@ -53,7 +53,8 @@ Location    →  Casablanca, Morocco  ·  Driver's license B
 - **Diplôme d'Ingénieur d'État en Cybersécurité** — EMSI Casablanca *(2024–2027)*
 - **DTS Développement Digital (Web Full Stack)** — ISTA Casablanca *(2022–2024)*
 - **Google** — Agile Project Management *(2025)* · **Meta** — Advanced React *(2024)*
-- **Oracle Cloud Infrastructure** — DevOps Professional & Cloud Security Professional *(in progress)*
+- **Oracle Cloud Infrastructure** — DevOps Professional *(2026)*
+- **Oracle Cloud Infrastructure** — Cloud Security Professional *(2026)*
 
 ---
 
